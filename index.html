@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLOSET AYSA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">CLOSET AYSA</div>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="cadrasto.html">Cadastro</a>
+    <a href="rastreamento.html">Rastrear Pedido</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h1>Nova Coleção 2026</h1>
+  <p>Elegance Premium</p>
+  <button onclick="window.location.href='cadastro.html'">
+    Comprar Agora
+  </button>
+</section>
+
+<section id="produtos" class="produtos">
+
+  <div class="card">
+    <img src="bolsa.jpg">
+    <h2>Bolsa Aysa</h2>
+    <p>R$ 389,99</p>
+    <button onclick="comprar('Bolsa Aysa')">Adicionar</button>
+  </div>
+
+  <div class="card">
+    <img src="vestido.jpg">
+    <h2>Vestido Aysa</h2>
+    <p>R$ 789,90</p>
+    <button onclick="comprar('Vestido Aysa')">Adicionar</button>
+  </div>
+
+  <div class="card">
+    <img src="salto.jpg">
+    <h2>Salto Aysa</h2>
+    <p>R$ 149,90</p>
+    <button onclick="comprar('Salto Aysa')">Adicionar</button>
+  </div>
+<script>
+
+let carrinho = [];
+
+function comprar(produto){
+
+  carrinho.push(produto);
+
+  alert(produto + " foi adicionado ao carrinho!");
+
+  console.log(carrinho);
+
+}
+
+</script>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

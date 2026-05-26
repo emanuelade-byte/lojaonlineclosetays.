@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cadastro - CLOSET AYSA</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#111,#2a0d1f,#3d102d);
+  padding:20px;
+}
+
+.cadastro{
+  width:100%;
+  max-width:450px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(15px);
+  border-radius:25px;
+  padding:35px;
+  color:white;
+  box-shadow:0 0 30px rgba(255,105,180,0.3);
+}
+
+.logo{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.logo h1{
+  color:#ffb6d9;
+  font-size:35px;
+  letter-spacing:3px;
+}
+
+.logo p{
+  color:#ddd;
+  margin-top:8px;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.input-box{
+  display:flex;
+  flex-direction:column;
+}
+
+.input-box label{
+  margin-bottom:8px;
+  color:#ffb6d9;
+  font-size:15px;
+}
+
+.input-box input{
+  padding:15px;
+  border:none;
+  border-radius:14px;
+  background:rgba(255,255,255,0.1);
+  color:white;
+  font-size:15px;
+  outline:none;
+}
+
+.input-box input::placeholder{
+  color:#ccc;
+}
+
+.input-box input:focus{
+  border:2px solid #ff69b4;
+}
+
+.botao{
+  margin-top:10px;
+}
+
+.botao button{
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:15px;
+  background:linear-gradient(135deg,#ff4fa3,#ff8ac5);
+  color:white;
+  font-size:17px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.botao button:hover{
+  transform:scale(1.03);
+  box-shadow:0 0 20px rgba(255,105,180,0.5);
+}
+
+/* BOTÃO HOME */
+
+.home-btn{
+  margin-top:18px;
+  text-align:center;
+}
+
+.home-btn a{
+  display:inline-block;
+
+  width:100%;
+
+  padding:15px;
+
+  border-radius:15px;
+
+  text-decoration:none;
+
+  background:
+  linear-gradient(135deg,#ff69b4,#ffc4df);
+
+  color:white;
+
+  font-size:16px;
+  font-weight:bold;
+
+  transition:0.3s;
+
+  box-shadow:
+  0 0 20px rgba(255,105,180,0.35);
+}
+
+.home-btn a:hover{
+  transform:scale(1.03);
+
+  box-shadow:
+  0 0 25px rgba(255,105,180,0.55);
+}
+
+.footer{
+  text-align:center;
+  margin-top:20px;
+  color:#ccc;
+  font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="cadastro">
+
+  <div class="logo">
+
+    <h1>CLOSET AYSA</h1>
+
+    <p>Finalize seu pedido</p>
+
+  </div>
+
+  <form>
+
+    <div class="input-box">
+      <label>Nome Completo</label>
+      <input type="text" placeholder="Digite seu nome">
+    </div>
+
+    <div class="input-box">
+      <label>E-mail</label>
+      <input type="email" placeholder="Digite seu e-mail">
+    </div>
+
+    <div class="input-box">
+      <label>Telefone</label>
+      <input type="tel" placeholder="(00) 00000-0000">
+    </div>
+
+    <div class="input-box">
+      <label>Endereço</label>
+      <input type="text" placeholder="Rua, número e bairro">
+    </div>
+
+    <div class="input-box">
+      <label>Cidade</label>
+      <input type="text" placeholder="Sua cidade">
+    </div>
+
+    <div class="input-box">
+      <label>CEP</label>
+      <input type="text" placeholder="00000-000">
+    </div>
+
+    <div class="botao">
+
+      <button type="submit">
+        Concluir Pedido
+      </button>
+
+    </div>
+
+  </form>
+
+  <!-- BOTÃO PARA PÁGINA INICIAL -->
+
+  <div class="home-btn">
+
+    <a href="index.html">
+      ⬅ Voltar para Página Inicial
+    </a>
+
+  </div>
+
+  <div class="footer">
+    CLOSET AYSA © 2026
+  </div>
+
+</div>
+
+</body>
+</html>

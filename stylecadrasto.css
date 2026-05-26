@@ -1,0 +1,203 @@
+/* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');  
+
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+/* BODY */
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:
+  radial-gradient(circle at top,#ff4fa350 0%,transparent 30%),
+  radial-gradient(circle at bottom,#ffb6d950 0%,transparent 30%),
+  linear-gradient(135deg,#0f0f0f,#1c0f18,#2a1323);
+  overflow:hidden;
+  padding:20px;
+}
+
+/* CARD */
+
+.cadastro{
+  position:relative;
+  width:100%;
+  max-width:480px;
+  padding:40px;
+  border-radius:30px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,0.1);
+  box-shadow:
+  0 0 40px rgba(255,105,180,0.25),
+  0 0 90px rgba(255,105,180,0.1);
+  animation:entrada 1s ease;
+}
+
+/* BRILHO */
+
+.cadastro::before{
+  content:'';
+  position:absolute;
+  top:-120px;
+  left:-120px;
+  width:250px;
+  height:250px;
+  background:#ff4fa3;
+  opacity:0.15;
+  filter:blur(80px);
+  border-radius:50%;
+}
+
+/* TOPO */
+
+.logo{
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.logo h1{
+  font-size:40px;
+  color:#ffb6d9;
+  letter-spacing:5px;
+  font-weight:700;
+  text-shadow:0 0 20px rgba(255,182,217,0.8);
+}
+
+.logo p{
+  color:#e8e8e8;
+  margin-top:10px;
+  font-size:15px;
+  letter-spacing:1px;
+}
+
+/* FORM */
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+/* INPUT */
+
+.input-box{
+  display:flex;
+  flex-direction:column;
+}
+
+.input-box label{
+  margin-bottom:8px;
+  color:#ffb6d9;
+  font-size:14px;
+  font-weight:500;
+}
+
+.input-box input{
+  height:58px;
+  border:none;
+  outline:none;
+  border-radius:18px;
+  padding:0 18px;
+  font-size:15px;
+  color:white;
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.08);
+  transition:0.4s;
+}
+
+/* PLACEHOLDER */
+
+.input-box input::placeholder{
+  color:#cfcfcf;
+}
+
+/* EFEITO INPUT */
+
+.input-box input:focus{
+  border:1px solid #ff69b4;
+  background:rgba(255,255,255,0.12);
+  box-shadow:
+  0 0 15px rgba(255,105,180,0.4),
+  0 0 35px rgba(255,105,180,0.15);
+  transform:scale(1.02);
+}
+
+/* BOTÃO */
+
+.botao{
+  margin-top:10px;
+}
+
+.botao button{
+  width:100%;
+  height:60px;
+  border:none;
+  border-radius:18px;
+  background:linear-gradient(135deg,#ff4fa3,#ff8ac5,#ffc4df);
+  color:white;
+  font-size:17px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.4s;
+  letter-spacing:1px;
+  box-shadow:0 10px 25px rgba(255,79,163,0.35);
+}
+
+/* HOVER BOTÃO */
+
+.botao button:hover{
+  transform:translateY(-4px) scale(1.02);
+  box-shadow:
+  0 15px 35px rgba(255,79,163,0.45),
+  0 0 30px rgba(255,182,217,0.3);
+}
+
+/* FOOTER */
+
+.footer{
+  margin-top:25px;
+  text-align:center;
+  color:#d9d9d9;
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes entrada{
+
+  from{
+    opacity:0;
+    transform:translateY(40px) scale(0.95);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0) scale(1);
+  }
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:600px){
+
+  .cadastro{
+    padding:30px 22px;
+  }
+
+  .logo h1{
+    font-size:30px;
+  }
+
+}

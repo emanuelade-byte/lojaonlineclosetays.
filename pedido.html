@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedido - CLOSET AYSA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">CLOSET AYSA</div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="index.html#produtos">Produtos</a>
+    <a href="contact.html">Contato</a>
+  </nav>
+</header>
+
+<section class="contact-page">
+  <div class="contact-container">
+    <div class="contact-info">
+      <h1>Finalizar pedido</h1>
+      <p>Escolha seu produto e informe seus dados para enviar seu pedido rapidamente.</p>
+      <p>Depois de enviar, um email será aberto para confirmar o pedido com nossa equipe.</p>
+    </div>
+
+    <form id="orderForm">
+      <div class="form-group">
+        <label for="product">Produto</label>
+        <select id="product" name="product" required>
+          <option value="Bolsa Aysa">Bolsa Aysa</option>
+          <option value="Joias Aysa">Joias Aysa</option>
+          <option value="Salto Aysa">Salto Aysa</option>
+          <option value="Colar Aysa">Colar Aysa</option>
+          <option value="Vestido Aysa">Vestido Aysa</option>
+          <option value="Croped Aysa">Croped Aysa</option>
+          <option value="Calça de Couro Aysa">Calça de Couro Aysa</option>
+          <option value="Jaqueta de Couro Aysa">Jaqueta de Couro Aysa</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantidade</label>
+        <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+      </div>
+
+      <div class="form-group">
+        <label for="name">Nome completo</label>
+        <input type="text" id="name" name="name" placeholder="Seu nome" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Telefone</label>
+        <input type="tel" id="phone" name="phone" placeholder="(11) 99999-9999" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Mensagem</label>
+        <textarea id="message" name="message" rows="5" placeholder="Algum detalhe extra para o pedido?"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Enviar pedido</button>
+    </form>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
